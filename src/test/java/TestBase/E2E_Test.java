@@ -26,7 +26,7 @@ public class E2E_Test {
     @Step("adding items to cart")
     @Test(priority = 2)
     public static void addingItemsToCart() {
-        HomePage.addingBackpack()
+        InventoryPage.addingBackpack()
                 .addingOnesie()
                 .clickOnCartButton()
                 .validateSuccessfulAdding();

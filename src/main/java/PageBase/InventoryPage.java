@@ -7,7 +7,7 @@ import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 
 
-public class HomePage {
+public class InventoryPage {
 
     //locators
     private static final By backpack = By.id("add-to-cart-sauce-labs-backpack");
@@ -19,21 +19,21 @@ public class HomePage {
 
     //actions
     @Step("Adding backpack to the cart")
-    public static HomePage addingBackpack() {
+    public static InventoryPage addingBackpack() {
         ElementAction.clickOnButton(backpack);
         LogsUtils.info("Adding backpack to the cart successfully");
-        return new HomePage();
+        return new InventoryPage();
     }
 
     @Step("Adding onesie product to the cart successfully")
-    public HomePage addingOnesie() {
+    public InventoryPage addingOnesie() {
         ElementAction.clickOnButton(onesie);
         LogsUtils.info("Adding onesie product to the cart successfully");
         return this;
     }
 
     @Step("Click on cart button")
-    public HomePage clickOnCartButton() {
+    public InventoryPage clickOnCartButton() {
         ElementAction.clickOnButton(shopingCartButton);
         LogsUtils.info("Clicking on cart button successfully");
         return this;
