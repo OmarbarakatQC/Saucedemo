@@ -2,10 +2,13 @@ package PageBase;
 
 import Utils.Assertions;
 import Utils.ElementAction;
+import Utils.LoadData;
 import Utils.LogsUtils;
 import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+
+import java.io.IOException;
 
 public class LoginPage {
 
@@ -17,8 +20,8 @@ public class LoginPage {
 
     //actions
     @Step("Navigating to login page")
-    public static void navigateTologinpage(WebDriver driver) {
-        driver.navigate().to("https://www.saucedemo.com/inventory.html");
+    public static void navigateTologinpage(WebDriver driver) throws IOException {
+        driver.navigate().to(LoadData.dataLoad("BaseURL"));
         LogsUtils.info("navigating to login page successfully");
     }
 

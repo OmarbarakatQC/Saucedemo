@@ -4,6 +4,7 @@ import Driver.DriverManager;
 import io.qameta.allure.Step;
 import org.openqa.selenium.By;
 
+
 public class ElementAction {
 
     @Step("A data have been sent to a locator")
@@ -28,4 +29,6 @@ public class ElementAction {
         }
         LogsUtils.info("clicking on an element was not done successfully");
     }
+
+
 }

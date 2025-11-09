@@ -9,7 +9,6 @@ import org.openqa.selenium.By;
 public class CartPage {
 
     //locators
-
     private static final By checkOutButon = By.id("checkout");
 
     //actions

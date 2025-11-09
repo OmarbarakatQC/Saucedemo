@@ -11,7 +11,6 @@ import org.openqa.selenium.By;
 public class OverViewPage {
 
     //locator
-
     private static final By finish =
             By.id("finish");
 
