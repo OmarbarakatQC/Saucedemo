@@ -1,6 +1,0 @@
-[INFO] - [02-11-2025 15:28:06] [main] [Driver.BrowserFactory] - selecting the browser
-[INFO] - [02-11-2025 15:28:12] [main] [Driver.DriverManager] - setting the driver
-[INFO] - [02-11-2025 15:28:12] [main] [Driver.DriverManager] - get an instant version of the Driver
-[INFO] - [02-11-2025 15:28:12] [main] [Driver.DriverManager] - get the driver with the selected browser
-[INFO] - [02-11-2025 15:28:12] [main] [PageBase.LoginPage] - navigating to login page successfully
-[INFO] - [02-11-2025 15:28:13] [main] [Driver.DriverManager] - get the driver with the selected browser

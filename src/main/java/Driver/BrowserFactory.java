@@ -55,7 +55,6 @@ public class BrowserFactory {
                 firefoxOptions.addArguments("--no-sandbox");
                 firefoxOptions.addArguments("--disable-gpu");
                 LogsUtils.info("browser was selected as Firefox browser");
-
                 return new FirefoxDriver(firefoxOptions);
 
             case "safari":
@@ -69,12 +68,14 @@ public class BrowserFactory {
                 options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
                 options.addArguments("--disable-notifications");
                 options.addArguments("--disable-popup-blocking");
+                options.addArguments("--disable-infobars");
                 options.addArguments("--start-maximized");
                 options.addArguments("--disable-extensions");
                 options.addArguments("--disable-features=PasswordBreachDetection");
                 options.addArguments("--disable-dev-shm-usage");
                 options.addArguments("--no-sandbox");
                 options.addArguments("--disable-gpu");
+                options.addArguments("--guest");
                 LogsUtils.info("browser was selected as Chrome browser");
                 return new ChromeDriver(options);
         }

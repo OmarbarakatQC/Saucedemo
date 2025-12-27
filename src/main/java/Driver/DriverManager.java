@@ -6,6 +6,7 @@ import org.openqa.selenium.WebDriver;
 
 import static org.testng.AssertJUnit.fail;
 
+
 public class DriverManager {
 
     private static final ThreadLocal<WebDriver> driverThreadLocal = new ThreadLocal<>();
@@ -24,7 +25,7 @@ public class DriverManager {
     public static WebDriver getDriver() {
         LogsUtils.info("get the driver with the selected browser");
         if (driverThreadLocal.get() == null) {
-            fail("driver is null ");
+            fail("driver is null");
         }
         return driverThreadLocal.get();
     }
